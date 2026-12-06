@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#6c5ce7">
+<meta name="referrer" content="no-referrer">
+<title>Storybook Reader</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="lock" class="lock">
+  <form id="lockForm" class="lockbox" autocomplete="off">
+    <div class="logo">📚</div>
+    <h1>Storybook Reader</h1>
+    <input id="pw" type="password" placeholder="Password" autocomplete="current-password" aria-label="Password" required>
+    <label class="remember"><input id="remember" type="checkbox"> Remember me on this device</label>
+    <button type="submit" id="unlockBtn">Open</button>
+    <p id="lockMsg" class="msg" role="alert"></p>
+  </form>
+</section>
+
+<main id="app" hidden>
+  <header class="top">
+    <h1>📚 Storybook Reader</h1>
+    <button id="lockBtn" class="ghost" title="Lock and forget this device">🔒 Lock</button>
+  </header>
+  <div class="controls">
+    <input id="search" type="search" placeholder="🔍 Search stories…" aria-label="Search by title">
+    <div class="chips" id="ageChips" aria-label="Age"></div>
+    <div class="chips" id="catChips" aria-label="Category"></div>
+    <div id="count" class="count"></div>
+  </div>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="empty" hidden>No stories found. Try another word or filter. 🔎</p>
+  <footer class="foot">Stories open in Google Drive and need Drive access.</footer>
+</main>
+<script src="crypto.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
